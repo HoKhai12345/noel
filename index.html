@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Giáng Sinh An Lành</title>
+    <meta
+      name="description"
+      content="Tấm thiệp Giáng Sinh tĩnh: tuyết rơi, cây thông, và một món quà nhỏ."
+    />
+    <meta name="theme-color" content="#07101c" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Tới nội dung</a>
+
+    <div class="garland" aria-hidden="true">
+      <svg viewBox="0 0 1200 80" preserveAspectRatio="none">
+        <path
+          d="M0 14 C50 14 70 50 100 50 C130 50 150 14 200 14 C250 14 270 50 300 50 C330 50 350 14 400 14 C450 14 470 50 500 50 C530 50 550 14 600 14 C650 14 670 50 700 50 C730 50 750 14 800 14 C850 14 870 50 900 50 C930 50 950 14 1000 14 C1050 14 1070 50 1100 50 C1130 50 1150 14 1200 14"
+          stroke="#2a1c14"
+          stroke-width="5"
+          fill="none"
+          opacity=".45"
+        />
+        <path
+          d="M0 14 C50 14 70 50 100 50 C130 50 150 14 200 14 C250 14 270 50 300 50 C330 50 350 14 400 14 C450 14 470 50 500 50 C530 50 550 14 600 14 C650 14 670 50 700 50 C730 50 750 14 800 14 C850 14 870 50 900 50 C930 50 950 14 1000 14 C1050 14 1070 50 1100 50 C1130 50 1150 14 1200 14"
+          stroke="#8a6b52"
+          stroke-width="2"
+          fill="none"
+        />
+      </svg>
+      <div class="bulbs">
+        <i style="left: 2%; top: 8px"></i>
+        <i style="left: 8.3%; top: 44px"></i>
+        <i style="left: 16.7%; top: 8px"></i>
+        <i style="left: 25%; top: 44px"></i>
+        <i style="left: 33.3%; top: 8px"></i>
+        <i style="left: 41.7%; top: 44px"></i>
+        <i style="left: 50%; top: 8px"></i>
+        <i style="left: 58.3%; top: 44px"></i>
+        <i style="left: 66.7%; top: 8px"></i>
+        <i style="left: 75%; top: 44px"></i>
+        <i style="left: 83.3%; top: 8px"></i>
+        <i style="left: 91.7%; top: 44px"></i>
+        <i style="left: 98%; top: 8px"></i>
+      </div>
+    </div>
+
+    <header class="hero">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="moon-glow" aria-hidden="true"><div class="moon"></div></div>
+      <svg class="horizon" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <g fill="#0e2a22">
+          <path d="M40 250 L90 140 L140 250 Z" />
+          <path d="M110 262 L175 112 L240 262 Z" />
+          <path d="M230 255 L285 158 L340 255 Z" />
+          <path d="M360 260 L430 108 L500 260 Z" />
+          <path d="M900 258 L955 150 L1010 258 Z" />
+          <path d="M1030 262 L1100 124 L1170 262 Z" />
+          <path d="M1188 252 L1235 168 L1282 252 Z" />
+          <path d="M1270 260 L1345 120 L1420 260 Z" />
+        </g>
+        <g>
+          <rect x="560" y="208" width="50" height="34" rx="2" fill="#162636" />
+          <polygon points="552,210 585,182 618,210" fill="#1c3346" />
+          <rect class="lit" x="572" y="218" width="10" height="10" />
+          <rect class="lit dim" x="590" y="218" width="10" height="10" />
+          <rect x="680" y="216" width="36" height="28" rx="2" fill="#162636" />
+          <rect class="lit" x="690" y="224" width="8" height="8" style="animation-delay: .8s" />
+        </g>
+        <path
+          fill="#d5e0ee"
+          d="M0 248 C 200 200, 360 286, 560 236 C 800 176, 1020 280, 1440 214 L1440 360 L0 360 Z"
+        />
+        <path
+          fill="#f4f8fc"
+          d="M0 292 C 240 248, 460 328, 720 286 C 1000 240, 1220 320, 1440 276 L1440 360 L0 360 Z"
+        />
+      </svg>
+      <canvas id="snow" aria-hidden="true"></canvas>
+
+      <div class="hero-grid" id="content">
+        <article class="card">
+          <p class="eyebrow">Mùa Giáng Sinh <span id="year">2026</span></p>
+          <h1>
+            <span class="kicker">Chúc mừng</span>
+            Giáng Sinh
+          </h1>
+          <p class="merry">Merry Christmas</p>
+          <p class="lead">
+            Tuyết rơi ngoài khung cửa. Trong này là một tấm thiệp, một cây thông,
+            và một món quà rất nhỏ.
+          </p>
+
+          <div class="count" id="count">
+            <div><strong id="dd">--</strong><span>ngày</span></div>
+            <div><strong id="hh">--</strong><span>giờ</span></div>
+            <div><strong id="mm">--</strong><span>phút</span></div>
+            <div><strong id="ss">--</strong><span>giây</span></div>
+          </div>
+          <p class="count-caption" id="count-caption">Đếm tới nửa đêm 25 tháng 12</p>
+          <p class="arrived" id="arrived" hidden>Giáng Sinh đã đến. Chúc bạn một mùa thật ấm.</p>
+
+          <div class="actions">
+            <button class="btn primary" id="open-letter" type="button">Mở phong thư</button>
+            <a class="btn ghost" href="#wishes">Xem lời chúc</a>
+          </div>
+
+          <button class="seal" id="seal" type="button" aria-label="Mở phong thư">Noel</button>
+        </article>
+
+        <div class="scene">
+          <div class="tree-wrap">
+            <div class="tree" aria-hidden="true">
+              <div class="star"></div>
+              <div class="branch b1"></div>
+              <div class="branch b2"></div>
+              <div class="branch b3"></div>
+              <div class="trunk"></div>
+              <span class="ball" style="--c: #f2d16b; left: 54%; top: 28%; animation-delay: .2s"></span>
+              <span class="ball" style="--c: #e24b4b; left: 40%; top: 40%; animation-delay: .6s"></span>
+              <span class="ball" style="--c: #7ec8ff; left: 63%; top: 44%; animation-delay: 1s"></span>
+              <span class="ball" style="--c: #ff8fb3; left: 34%; top: 56%; animation-delay: .4s"></span>
+              <span class="ball" style="--c: #f2d16b; left: 58%; top: 60%; animation-delay: 1.3s"></span>
+              <span class="ball" style="--c: #e24b4b; left: 46%; top: 70%; animation-delay: .9s"></span>
+              <span class="cap" style="left: 48%; top: 33%"></span>
+              <span class="cap" style="left: 36%; top: 48%"></span>
+              <span class="cap" style="left: 60%; top: 52%"></span>
+              <span class="cap" style="left: 42%; top: 66%"></span>
+            </div>
+          </div>
+          <div class="mound" aria-hidden="true"></div>
+          <div class="presents">
+            <div class="present gold" aria-hidden="true"></div>
+            <button
+              class="present gift"
+              id="gift"
+              type="button"
+              aria-expanded="false"
+              aria-controls="gift-note"
+            >
+              <span class="sr">Mở quà</span>
+            </button>
+            <div class="present green" aria-hidden="true"></div>
+          </div>
+          <p class="hint" id="gift-hint">Hộp đỏ bấm được.</p>
+          <p class="note" id="gift-note" hidden>
+            Món quà hôm nay: được chậm lại một chút, không phải làm gì cả.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <section class="wishes" id="wishes">
+      <div class="wrap">
+        <h2>Ba điều đủ ấm</h2>
+        <p class="intro">Không cần một mùa hoàn hảo.</p>
+        <div class="wish-grid">
+          <article class="wish">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path
+                d="M16 4 a8 8 0 1 0 8 12 a6 6 0 1 1 -8 -12z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              />
+            </svg>
+            <h3>Đêm yên</h3>
+            <p>Tắt bớt một thông báo. Giữ lại một cuộc trò chuyện.</p>
+          </article>
+          <article class="wish">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path
+                d="M8 12 h16 v6 a6 6 0 0 1 -6 6 h-4 a6 6 0 0 1 -6 -6z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              />
+              <path d="M12 24 v3 h8 v-3" fill="none" stroke="currentColor" stroke-width="1.6" />
+            </svg>
+            <h3>Bàn ăn</h3>
+            <p>Món gì cũng được, miễn là có người hỏi bạn thêm cơm.</p>
+          </article>
+          <article class="wish">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path
+                d="M16 4 l2.2 6.4 H25 l-5.4 4 2 6.6 L16 17.8 10.4 21 l2-6.6 L7 10.4 h6.8z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <h3>Năm mới</h3>
+            <p>Không cần hứa nhiều. Một việc tử tế, làm đến nơi, là đủ.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Demo tĩnh · một tấm thiệp cho mùa đông · <span id="footer-year">2026</span></p>
+    </footer>
+
+    <dialog id="letter" aria-labelledby="letter-title">
+      <article class="letter">
+        <button class="close" id="close-letter" type="button" aria-label="Đóng thư">×</button>
+        <p class="merry">thiệp tay</p>
+        <h2 id="letter-title">Gửi bạn,</h2>
+        <p>
+          Ngoài kia tuyết rơi rất chậm. Trong nhà, một ngọn đèn là đủ.
+        </p>
+        <p>
+          Cảm ơn bạn đã đi cùng năm vừa rồi — những ngày ồn ào, và cả những ngày
+          chẳng có gì để kể. Giáng Sinh này, chúc bạn ngủ ngon, ăn ngon, và gặp
+          điều dễ chịu vào đúng lúc.
+        </p>
+        <p class="sign">Giữ ấm nhé.<br />— Một tấm thiệp nhỏ</p>
+      </article>
+    </dialog>
+
+    <noscript>
+      <p class="noscript">
+        Trang vẫn là một tấm thiệp. Bật JavaScript nếu bạn muốn tuyết rơi và đồng hồ đếm ngược.
+      </p>
+    </noscript>
+
+    <script src="main.js"></script>
+  </body>
+</html>
